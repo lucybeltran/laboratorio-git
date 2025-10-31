@@ -1,0 +1,18 @@
+# 1. Inicializar repositorio local
+git init
+
+# 2. Configurar usuario (solo la primera vez o si hay problemas)
+git config --global user.name "tu_usuario"
+git config --global user.email "tu_email@example.com"
+
+# 3. Agregar todos los archivos al área de preparación
+git add .
+
+# 4. Hacer commit con mensaje
+git commit -m "Primer commit"
+
+# 5. Conectar con repositorio remoto (reemplaza la URL con la tuya)
+git remote add origin https://github.com/usuario/nombre-repo.git
+
+# 6. Subir los archivos al repositorio remoto
+git push -u origin master
